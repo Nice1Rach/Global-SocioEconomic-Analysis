@@ -1,0 +1,23 @@
+
+Call:
+lm(formula = Happiness.Score ~ GDP.Per.Capita + Life.expectancy + 
+    Freedom + Social.support, data = multiple_regression_data)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-1.48814 -0.37887  0.03646  0.31878  1.58189 
+
+Coefficients:
+                  Estimate Std. Error t value Pr(>|t|)    
+(Intercept)     -1.063e+00  6.878e-01  -1.546 0.124981    
+GDP.Per.Capita   2.902e-05  6.855e-06   4.234 4.75e-05 ***
+Life.expectancy  5.038e-02  1.193e-02   4.223 4.95e-05 ***
+Freedom          1.700e+00  4.379e-01   3.883 0.000176 ***
+Social.support   2.315e+00  6.078e-01   3.808 0.000230 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.596 on 111 degrees of freedom
+Multiple R-squared:  0.7504,	Adjusted R-squared:  0.7414 
+F-statistic: 83.43 on 4 and 111 DF,  p-value: < 2.2e-16
+

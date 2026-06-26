@@ -1,0 +1,168 @@
+    Country.Name    Country.Code      Year      Agriculture....GDP.
+ Length   :215   Length   :215   Min.   :2000   Min.   : 0.01665   
+ N.unique :215   N.unique :215   1st Qu.:2000   1st Qu.: 2.86992   
+ N.blank  :  0   N.blank  :  0   Median :2000   Median : 8.59902   
+ Min.nchar:  4   Min.nchar:  3   Mean   :2000   Mean   :12.99581   
+ Max.nchar: 30   Max.nchar:  3   3rd Qu.:2000   3rd Qu.:20.79192   
+                                 Max.   :2000   Max.   :76.07454   
+                                                NAs    :12         
+ Ease.of.Doing.Business Education.Expenditure....GDP. Export....GDP.   
+ Min.   :20.12          Min.   : 2.925                Min.   :  4.698  
+ 1st Qu.:52.37          1st Qu.:10.724                1st Qu.: 20.829  
+ Median :61.29          Median :13.692                Median : 36.023  
+ Mean   :61.27          Mean   :14.443                Mean   : 42.520  
+ 3rd Qu.:72.36          3rd Qu.:17.644                3rd Qu.: 54.617  
+ Max.   :87.02          Max.   :30.789                Max.   :188.351  
+ NAs    :26             NAs    :16                    NAs    :20       
+     GDP.x           Health.Expenditure....GDP. Import....GDP.   
+ Min.   :1.507e+07   Min.   : 1.505             Min.   :  9.099  
+ 1st Qu.:1.718e+09   1st Qu.: 3.839             1st Qu.: 27.220  
+ Median :6.863e+09   Median : 5.201             Median : 39.395  
+ Mean   :1.582e+11   Mean   : 5.597             Mean   : 47.168  
+ 3rd Qu.:4.921e+10   3rd Qu.: 7.035             3rd Qu.: 58.355  
+ Max.   :1.025e+13   Max.   :22.375             Max.   :176.014  
+ NAs    :3           NAs    :25                 NAs    :20       
+ Industry....GDP. Inflation.Rate         R.D            Service....GDP.
+ Min.   : 4.247   Min.   : -3.846   Min.   :1.844e+05   Min.   :10.86  
+ 1st Qu.:19.122   1st Qu.:  1.740   1st Qu.:7.963e+06   1st Qu.:44.21  
+ Median :24.259   Median :  3.392   Median :4.731e+07   Median :53.09  
+ Mean   :27.029   Mean   : 13.018   Mean   :4.411e+09   Mean   :53.17  
+ 3rd Qu.:31.867   3rd Qu.:  8.042   3rd Qu.:5.607e+08   3rd Qu.:61.74  
+ Max.   :84.796   Max.   :513.907   Max.   :2.695e+11   Max.   :93.31  
+ NAs    :11       NAs    :24        NAs    :66          NAs    :13     
+  Unemployment     Population.x            Land         
+ Min.   : 0.611   Min.   :9.638e+03   Min.   :       2  
+ 1st Qu.: 3.821   1st Qu.:6.254e+05   1st Qu.:   11145  
+ Median : 6.939   Median :5.123e+06   Median :   99260  
+ Mean   : 8.608   Mean   :2.847e+07   Mean   :  626294  
+ 3rd Qu.:11.863   3rd Qu.:1.660e+07   3rd Qu.:  455130  
+ Max.   :32.200   Max.   :1.263e+09   Max.   :17098240  
+ NAs    :29                                             
+   Continent.Name     Export              Import         
+ Length   :215    Min.   :7.960e+06   Min.   :6.268e+07  
+ N.unique :  6    1st Qu.:7.064e+08   1st Qu.:9.664e+08  
+ N.blank  :  0    Median :3.162e+09   Median :3.562e+09  
+ Min.nchar:  4    Mean   :4.014e+10   Mean   :3.996e+10  
+ Max.nchar: 13    3rd Qu.:2.329e+10   3rd Qu.:1.958e+10  
+                  Max.   :1.096e+12   Max.   :1.477e+12  
+                  NAs    :20          NAs    :20         
+ Education.Expenditure Health.Expenditure    Net.Trade         
+ Min.   :9.192e+06     Min.   :3.373e+06   Min.   :-3.811e+11  
+ 1st Qu.:2.940e+08     1st Qu.:7.398e+07   1st Qu.:-7.517e+08  
+ Median :1.153e+09     Median :4.383e+08   Median :-1.261e+08  
+ Mean   :2.133e+10     Mean   :1.507e+10   Mean   : 1.837e+08  
+ 3rd Qu.:7.229e+09     3rd Qu.:2.277e+09   3rd Qu.: 1.162e+09  
+ Max.   :1.477e+12     Max.   :1.280e+12   Max.   : 6.780e+10  
+ NAs    :18            NAs    :25          NAs    :20          
+ GDP.Per.Capita     Population.Density   Density..P.Km2.
+ Min.   :   123.0   Min.   :1.369e-01   Length   :215   
+ 1st Qu.:   690.1   1st Qu.:2.639e+01   N.unique :120   
+ Median :  2107.7   Median :7.229e+01   N.blank  :  0   
+ Mean   :  9253.5   Mean   :3.793e+02   Min.nchar:  1   
+ 3rd Qu.: 11688.4   3rd Qu.:1.747e+02   Max.nchar:  6   
+ Max.   :121457.6   Max.   :2.159e+04   NAs      : 49   
+ NAs    :3                                              
+    Abbreviation Agricultural.Land....   Land.Area.Km2.
+ Length   :215   Length   :215         Length   :215   
+ N.unique :164   N.unique :150         N.unique :166   
+ N.blank  :  3   N.blank  :  5         N.blank  :  0   
+ Min.nchar:  0   Min.nchar:  0         Min.nchar:  1   
+ Max.nchar:  2   Max.nchar:  6         Max.nchar:  9   
+ NAs      : 49   NAs      : 49         NAs      : 49   
+                                                       
+ Armed.Forces.size   Birth.Rate     Calling.Code    Capital.Major.City
+ Length   :215     Min.   : 5.90   Min.   :   1.0   Length   :215     
+ N.unique : 96     1st Qu.:10.71   1st Qu.:  84.5   N.unique :165     
+ N.blank  : 18     Median :17.91   Median : 257.5   N.blank  :  2     
+ Min.nchar:  0     Mean   :20.07   Mean   : 361.1   Min.nchar:  0     
+ Max.nchar:  9     3rd Qu.:28.72   3rd Qu.: 505.8   Max.nchar: 22     
+ NAs      : 49     Max.   :46.08   Max.   :1876.0   NAs      : 49     
+                   NAs    :53      NAs    :49                         
+   Co2.Emissions        CPI        CPI.Change....   Currency.Code
+ Length   :215   Length   :215   Length   :215    Length   :215  
+ N.unique :161   N.unique :151   N.unique : 80    N.unique :117  
+ N.blank  :  5   N.blank  : 14   N.blank  : 13    N.blank  : 13  
+ Min.nchar:  0   Min.nchar:  0   Min.nchar:  0    Min.nchar:  0  
+ Max.nchar:  9   Max.nchar:  8   Max.nchar:  7    Max.nchar:  3  
+ NAs      : 49   NAs      : 49   NAs      : 49    NAs      : 49  
+                                                                 
+ Fertility.Rate  Forested.Area....   Gasoline.Price       GDP.y    
+ Min.   :1.140   Length   :215     Length   :215    Length   :215  
+ 1st Qu.:1.680   N.unique :142     N.unique : 94    N.unique :166  
+ Median :2.240   N.blank  :  5     N.blank  : 14    N.blank  :  0  
+ Mean   :2.687   Min.nchar:  0     Min.nchar:  0    Min.nchar: 12  
+ 3rd Qu.:3.590   Max.nchar:  6     Max.nchar:  6    Max.nchar: 20  
+ Max.   :6.910   NAs      : 49     NAs      : 49    NAs      : 49  
+ NAs    :54                                                        
+ Gross.primary.education.enrollment....
+ Length   :215                         
+ N.unique :125                         
+ N.blank  :  5                         
+ Min.nchar:  0                         
+ Max.nchar:  7                         
+ NAs      : 49                         
+                                       
+ Gross.tertiary.education.enrollment.... Infant.mortality
+ Length   :215                           Min.   : 1.40   
+ N.unique :149                           1st Qu.: 5.65   
+ N.blank  : 10                           Median :13.65   
+ Min.nchar:  0                           Mean   :21.36   
+ Max.nchar:  7                           3rd Qu.:32.48   
+ NAs      : 49                           Max.   :84.50   
+                                         NAs    :53      
+    Largest.city Life.expectancy Maternal.mortality.ratio
+ Length   :215   Min.   :52.80   Min.   :   2.0          
+ N.unique :164   1st Qu.:66.67   1st Qu.:  12.0          
+ N.blank  :  3   Median :74.10   Median :  52.0          
+ Min.nchar:  0   Mean   :72.39   Mean   : 164.5          
+ Max.nchar: 23   3rd Qu.:77.88   3rd Qu.: 227.0          
+ NAs      : 49   Max.   :85.40   Max.   :1150.0          
+                 NAs    :55      NAs    :60              
+    Minimum.wage Official.language Out.of.pocket.health.expenditure
+ Length   :215   Length   :215     Length   :215                   
+ N.unique :104   N.unique : 71     N.unique :145                   
+ N.blank  : 36   N.blank  :  0     N.blank  :  4                   
+ Min.nchar:  0   Min.nchar:  4     Min.nchar:  0                   
+ Max.nchar:  7   Max.nchar: 22     Max.nchar:  6                   
+ NAs      : 49   NAs      : 49     NAs      : 49                   
+                                                                   
+ Physicians.per.thousand    Population.y
+ Min.   :0.010           Length   :215  
+ 1st Qu.:0.340           N.unique :166  
+ Median :1.510           N.blank  :  0  
+ Mean   :1.899           Min.nchar:  6  
+ 3rd Qu.:2.990           Max.nchar: 13  
+ Max.   :8.420           NAs      : 49  
+ NAs    :54                             
+ Population..Labor.force.participation....  Tax.revenue....
+ Length   :215                             Length   :215   
+ N.unique :128                             N.unique :108   
+ N.blank  : 15                             N.blank  : 20   
+ Min.nchar:  0                             Min.nchar:  0   
+ Max.nchar:  6                             Max.nchar:  6   
+ NAs      : 49                             NAs      : 49   
+                                                           
+   Total.tax.rate Unemployment.rate  Urban_population    Latitude      
+ Length   :215    Length   :215     Length   :215     Min.   :-40.901  
+ N.unique :138    N.unique :144     N.unique :164     1st Qu.:  2.178  
+ N.blank  :  9    N.blank  : 15     N.blank  :  3     Median : 16.465  
+ Min.nchar:  0    Min.nchar:  0     Min.nchar:  0     Mean   : 18.185  
+ Max.nchar:  7    Max.nchar:  6     Max.nchar: 11     3rd Qu.: 40.125  
+ NAs      : 49    NAs      : 49     NAs      : 49     Max.   : 64.963  
+                                                      NAs    :49       
+   Longitude        Social.support   Happiness.Score    Freedom      
+ Min.   :-175.198   Min.   :0.3410   Min.   :2.839   Min.   :0.0000  
+ 1st Qu.:  -6.319   1st Qu.:0.7290   1st Qu.:4.534   1st Qu.:0.3398  
+ Median :  20.554   Median :0.8350   Median :5.253   Median :0.4549  
+ Mean   :  18.372   Mean   :0.8022   Mean   :5.422   Mean   :0.4398  
+ 3rd Qu.:  46.702   3rd Qu.:0.9050   3rd Qu.:6.316   3rd Qu.:0.5577  
+ Max.   : 178.065   Max.   :0.9830   Max.   :7.587   Max.   :0.6697  
+ NAs    :49         NAs    :94       NAs    :80      NAs    :80      
+       Region   
+ Length   :215  
+ N.unique : 10  
+ N.blank  :  0  
+ Min.nchar: 12  
+ Max.nchar: 31  
+ NAs      : 80  
+                

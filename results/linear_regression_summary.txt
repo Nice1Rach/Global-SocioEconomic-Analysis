@@ -1,0 +1,20 @@
+
+Call:
+lm(formula = Happiness.Score ~ GDP.Per.Capita, data = analysis_data)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-2.06688 -0.48843  0.00824  0.57532  2.06237 
+
+Coefficients:
+                Estimate Std. Error t value Pr(>|t|)    
+(Intercept)    4.875e+00  8.607e-02   56.64   <2e-16 ***
+GDP.Per.Capita 7.652e-05  6.649e-06   11.51   <2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.8333 on 133 degrees of freedom
+  (80 observations deleted due to missingness)
+Multiple R-squared:  0.499,	Adjusted R-squared:  0.4952 
+F-statistic: 132.5 on 1 and 133 DF,  p-value: < 2.2e-16
+
